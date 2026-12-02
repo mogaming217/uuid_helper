@@ -3,10 +3,10 @@ import UIKit
 
 private let kChannelName = "nullptrx.github.io/uuid_helper"
 
-public class SwiftUuidHelperPlugin: NSObject, FlutterPlugin {
+public class UuidHelperPlugin: NSObject, FlutterPlugin {
  public static func register(with registrar: FlutterPluginRegistrar) {
          let channel = FlutterMethodChannel(name: kChannelName, binaryMessenger: registrar.messenger())
-         let instance = SwiftUuidHelperPlugin()
+         let instance = UuidHelperPlugin()
          registrar.addMethodCallDelegate(instance, channel: channel)
      }
 

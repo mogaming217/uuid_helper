@@ -13,7 +13,7 @@ A flutter plugin for generating a unique id
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'nullptrX' => 'nullptrX@gmail.com' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
+  s.source_files = 'uuid_helper/Sources/uuid_helper/**/*.swift'
   s.dependency 'Flutter'
   s.platform = :ios, '8.0'
 
